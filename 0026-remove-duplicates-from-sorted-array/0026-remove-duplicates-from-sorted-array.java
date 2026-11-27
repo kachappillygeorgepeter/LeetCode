@@ -7,7 +7,7 @@
 - If add() returns true, the element is new (not a duplicate).
 - Place that element at nums[ptr] and increment ptr.
 - If it returns false, skip the element because it is already present.
-5.Return ptr(it is k), which represents the number of unique elements. */
+5.Return ptr(it is k), which represents the number of unique elements.
 class Solution {
     public int removeDuplicates(int[] nums) {
         Set<Integer> set=new HashSet<>();
@@ -17,5 +17,19 @@ class Solution {
                nums[ptr++]=nums[i]; 
         }
         return ptr;
+    }
+}
+*/
+
+//                                       OPTIMAL SOLUTION
+//  We can just compare nums[i] and nums[i-1], we can replace HashSet by this method.
+class Solution {
+    public int removeDuplicates(int[] nums) {
+       int ptr=1;
+       for(int i=1; i<nums.length; i++) {
+            if(nums[i]!=nums[i-1])
+                nums[ptr++]=nums[i];
+       }
+       return ptr;
     }
 }
