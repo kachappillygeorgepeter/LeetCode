@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0128-longest-consecutive-sequence) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0125-valid-palindrome) |
@@ -166,4 +168,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0238-product-of-array-except-self) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
