@@ -1,10 +1,10 @@
-
+// Converted s.length() to len for better runtime
 class Solution {
     public int romanToInt(String s) {
-        int result=0;
-        for(int i=0; i<s.length(); i++) {
+        int result=0, len=s.length();;
+        for(int i=0; i<len; i++) {
             int current=convertToInt(s.charAt(i));
-            if (i+1<s.length() && current<convertToInt(s.charAt(i + 1))) 
+            if (i+1<len && current<convertToInt(s.charAt(i + 1))) 
                 result-=current;
             else
                 result+=current;
