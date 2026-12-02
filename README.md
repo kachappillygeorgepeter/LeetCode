@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0238-product-of-array-except-self) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0013-roman-to-integer) |
+| [0204-count-primes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0507-perfect-number) |
 ## String Matching
 |  |
@@ -194,4 +196,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
