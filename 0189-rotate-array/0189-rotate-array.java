@@ -17,16 +17,16 @@ class Solution {
 //Inplace approach
 class Solution {
     public void rotate(int[] nums, int k) {
+        int n=nums.length;
 
-
-        k=k%nums.length; 
+        k=k%n; 
         //The modulo operator (%) gives the remainder after division, which in this problem removes unnecessary full rotations when k is larger than the array's length. Rotating an array by its full length brings every element back to its starting spot, so rotating a 7-element array 10 times produces the exact same result as rotating it 3 times (10 % 7 = 3). Adding k = k % nums.length shrinks k down to a valid index range (0 to nums.length - 1), which saves extra work and prevents out-of-bounds crashes when accessing k - 1.
 
 
 
-        reverse(nums, 0, nums.length-1);  // Reverse entire array
+        reverse(nums, 0, n-1);  // Reverse entire array
         reverse(nums, 0, k-1);            // Reverse k pos
-        reverse(nums, k, nums.length-1);  // Reverse rest
+        reverse(nums, k, n-1);  // Reverse rest
     }
 
     void reverse(int nums[], int startIndex, int lastIndex) {
