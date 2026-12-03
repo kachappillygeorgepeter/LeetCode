@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0485-max-consecutive-ones](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0705-design-hashset](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0706-design-hashmap) |
 | [0912-sort-an-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0912-sort-an-array) |
