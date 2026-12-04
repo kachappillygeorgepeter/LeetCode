@@ -14,9 +14,8 @@ class Solution {
 //  Using Sum formula
 class Solution {
     public int missingNumber(int[] nums) {
-       int n=nums.length;
        int obtainedSum=0;
-       int actualSum=n*(n+1)/2;
+       int actualSum=nums.length*(nums.length+1)/2;
        for(int num:nums)
             obtainedSum+=num;
         return actualSum-obtainedSum;
