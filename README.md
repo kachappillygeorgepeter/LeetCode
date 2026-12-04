@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0485-max-consecutive-ones) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0706-design-hashmap) |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0912-sort-an-array) |
 ## Sliding Window
@@ -186,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0507-perfect-number) |
 ## String Matching
 |  |
@@ -224,4 +228,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0204-count-primes) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
