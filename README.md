@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0705-design-hashset](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0705-design-hashset) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [1768-merge-strings-alternately](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1768-merge-strings-alternately) |
