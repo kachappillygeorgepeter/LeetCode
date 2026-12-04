@@ -15,9 +15,8 @@ class Solution {
 class Solution {
     public int missingNumber(int[] nums) {
        int obtainedSum=0;
-       int actualSum=nums.length*(nums.length+1)/2;
        for(int num:nums)
             obtainedSum+=num;
-        return actualSum-obtainedSum;
+        return (nums.length*(nums.length+1)/2)-obtainedSum; // actualSum - obtainedSum
     }
 }
