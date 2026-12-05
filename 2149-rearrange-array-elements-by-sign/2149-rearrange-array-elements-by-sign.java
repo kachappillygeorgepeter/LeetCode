@@ -39,7 +39,7 @@ class Solution {
 */
 
 
-// No extra arrays or seprate stroing required in this method
+// No extra arrays or seprate stroing required in this method - YET THE MEMORY IS POOR BUT RUNTIME IS GREAT
 class Solution {
     public int[] rearrangeArray(int[] nums) {
         int ans[]=new int[nums.length];
