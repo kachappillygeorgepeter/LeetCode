@@ -5,7 +5,7 @@ class Solution {
     public int[] rearrangeArray(int[] nums) {
         int n=nums.length;
         int posIdx=0, negIdx=0;
-        int posNum[]=new int[n], negNum[]=new int[n];
+        int posNum[]=new int[n/2], negNum[]=new int[n/2];
 
         for(int num:nums) {
             if(num>-1)
@@ -14,13 +14,20 @@ class Solution {
                 negNum[negIdx++]=num;
         }
 
-        posIdx=0;
+/*      posIdx=0;
         negIdx=0;
         for(int i=0; i<n; i++) {
             if(i%2==0)
                 nums[i]=posNum[posIdx++];
             else
                 nums[i]=negNum[negIdx++];
+        }
+ */
+        posIdx=0;
+        negIdx=0;
+        for(int i=0; i<n-1; i+=2) {             // Submit 2: Enhanced this loop
+                nums[i]=posNum[posIdx++];
+                nums[i+1]=negNum[negIdx++];
         }
 
         return nums;
