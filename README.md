@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0049-group-anagrams) |
+| [0054-spiral-matrix](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0054-spiral-matrix) |
 | [1929-concatenation-of-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Trie
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0036-valid-sudoku) |
+| [0054-spiral-matrix](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0054-spiral-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
