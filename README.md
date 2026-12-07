@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0796-rotate-string) |
 | [1768-merge-strings-alternately](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1768-merge-strings-alternately) |
+| [1903-largest-odd-number-in-string](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0680-valid-palindrome-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0680-valid-palindrome-ii) |
+| [1903-largest-odd-number-in-string](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0507-perfect-number) |
+| [1903-largest-odd-number-in-string](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## String Matching
 |  |
 | ------- |
