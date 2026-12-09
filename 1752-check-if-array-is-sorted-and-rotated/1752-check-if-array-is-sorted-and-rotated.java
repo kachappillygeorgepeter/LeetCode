@@ -1,4 +1,4 @@
-// Concatenate nums twice. Sort the original array. Convert sorted array into a string. Check if s contains w
+/* Concatenate nums twice. Sort the original array. Convert sorted array into a string. Check if s contains w
 import java.util.Arrays;
 
 class Solution {
@@ -16,5 +16,21 @@ class Solution {
             w.append(nums[i]).append("#");
 
         return s.toString().contains(w.toString());
+    }
+}
+
+
+SLOWEST CODE I HAVE WIRRTEN IN MY LIFE, LETS TRY SOMEHTING FASTERRRRRRRR
+
+*/
+
+class Solution {
+    public boolean check(int[] nums) {
+        int count=0;
+        for(int i=0; i<nums.length; i++)
+            if(nums[i]>nums[(i+1)%nums.length]) // Circular Array Traversal using %
+                count++;
+
+        return count<=1;
     }
 }
