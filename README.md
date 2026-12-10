@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0075-sort-colors) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0912-sort-an-array) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
