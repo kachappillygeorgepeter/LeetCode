@@ -26,10 +26,10 @@ class Solution {
             int j=i+1;
             int k=nums.length-1;
             while(j<k) {
-                int sum=nums[i]+nums[j]+nums[k];
-                if(sum>0)
+ //               int sum=nums[i]+nums[j]+nums[k];
+                if(nums[i]+nums[j]+nums[k]>0)
                     k--;
-                else if(sum<0)
+                else if(nums[i]+nums[j]+nums[k]<0)
                     j++;
                 else {
                     result.add(Arrays.asList(nums[i], nums[j++], nums[k--]));
