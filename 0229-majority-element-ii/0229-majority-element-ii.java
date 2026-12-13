@@ -1,0 +1,33 @@
+/*
+1. Find the max term
+2. Make an array for counting with max+1 space
+3. Get count
+4. Check count and add the elements tht satisfy the condtion of ebign greater than n/3
+*/
+class Solution {
+    public List<Integer> majorityElement(int[] nums) {
+        List<Integer> result=new ArrayList<>();
+
+        /*int max=Integer.MIN_VALUE;                       MEMORY PROBLEM FOR BIG NUMBERS
+        for(int i=0; i<nums.length; i++)
+            //max=(max<nums[i]?nums[i]:max);
+            if(max<nums[i])
+                max=nums[i];
+        
+        int count[]=new int[max+1];
+        for(int i:nums)
+            count[i]++;*/
+
+        Map<Integer, Integer> count=new HashMap<>();
+        for(int i=0; i<nums.length; i++)
+            count.put(nums[i], count.getOrDefault(nums[i], 0)+1);
+            //count.putIfAbsent(nums[i], 0);
+            //count.put(nums[i], count.get(nums[i])+1);
+
+        for(int i:count.keySet())
+            if(count.get(i)>(nums.length/3))
+                result.add(i);
+
+        return result;
+    }
+}
