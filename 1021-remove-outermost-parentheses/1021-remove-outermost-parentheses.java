@@ -6,13 +6,17 @@ class Solution {
 
         for(char ch:s.toCharArray()) {
             if(ch=='(') {
-                if(count>0) 
+                /*if(count>0)
                     result.append(ch);
-                count++;
+                count++;*/
+                if(count++>0)
+                    result.append(ch);
             } 
             else { //ch==')'
-                count--;
+                /*count--;
                 if(count>0) 
+                    result.append(ch);*/
+                if(--count>0) 
                     result.append(ch);
             }
         }
