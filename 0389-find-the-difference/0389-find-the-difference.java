@@ -1,4 +1,4 @@
-/*class Solution {
+class Solution {
     public char findTheDifference(String s, String t) {
         int sumt=0, sums=0;
 
@@ -10,9 +10,9 @@
 
         return (char)(sumt-sums); // Explicit conversion
     }
-}*/
+}
 
-class Solution {
+/*class Solution {
     public char findTheDifference(String s, String t) {
         int sum=0;
 
@@ -22,4 +22,5 @@ class Solution {
 
         return (char)sum; // Explicit conversion
     }
-}
+}               POOR MEMORY 
+*/
