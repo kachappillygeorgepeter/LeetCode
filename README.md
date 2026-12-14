@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0389-find-the-difference](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0705-design-hashset](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0706-design-hashmap) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0344-reverse-string) |
+| [0389-find-the-difference](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0680-valid-palindrome-ii](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0709-to-lower-case) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0389-find-the-difference](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0912-sort-an-array) |
 ## Sliding Window
@@ -288,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0389-find-the-difference) |
 ## Recursion
 |  |
 | ------- |
