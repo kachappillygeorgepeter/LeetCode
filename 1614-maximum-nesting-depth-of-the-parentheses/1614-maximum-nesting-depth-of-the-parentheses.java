@@ -12,17 +12,22 @@
 9. After traversing the entire string, return max.
 10. End.
  */
+
 class Solution {
     public int maxDepth(String s) {
         
         int nestingDepth=0, max=Integer.MIN_VALUE;
         for(int i=0; i<s.length(); i++) {
-            if(s.charAt(i)=='(')
+            char ch=s.charAt(i);
+            //if(s.charAt(i)=='(')
+            if(ch=='(')
                 nestingDepth++;
-            else if(s.charAt(i)==')')
+            //else if(s.charAt(i)==')')
+            else if(ch==')')
                 nestingDepth--;
-            if(max<nestingDepth)
-                max=nestingDepth;
+            max=Math.max(max, nestingDepth);
+            //if(max<nestingDepth)
+            //    max=nestingDepth;
         }
         return max;
     }
