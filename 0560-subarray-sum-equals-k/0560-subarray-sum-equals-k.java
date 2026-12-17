@@ -1,3 +1,4 @@
+/*                              BRUTE FORCE
 class Solution {
     public int subarraySum(int[] nums, int k) {
         
@@ -16,7 +17,7 @@ class Solution {
     }
 }
 
-/*
+//
 1 2 3 4 5
 1 2 3 4
 1 2 3
@@ -43,4 +44,23 @@ If i make a loop tht can pass through all elements like this, should be fine ig.
 
 GPT:For an array of size n, the total number of non-empty contiguous subarrays is
             (n*(n+1))/2
+//
 */
+
+public class Solution {
+    public int subarraySum(int[] nums, int k) {
+
+        int count=0, sum=0;
+        HashMap<Integer, Integer> map=new HashMap<>();
+        map.put(0, 1); //To avoid the back calculation of nums[i-1] where i=0
+      
+        for(int i=0; i<nums.length; i++) {
+            sum+=nums[i];
+            if(map.containsKey(sum-k))
+                count+=map.get(sum-k);
+            map.put(sum, map.getOrDefault(sum, 0)+1);
+        }
+
+        return count;
+    }
+}
