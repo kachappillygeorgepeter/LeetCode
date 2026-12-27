@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1903-largest-odd-number-in-string) |
+| [3894-traffic-signal-color](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1903-largest-odd-number-in-string](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2235-add-two-integers](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/2235-add-two-integers) |
+| [3894-traffic-signal-color](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
