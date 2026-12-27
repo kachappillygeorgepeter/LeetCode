@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0706-design-hashmap) |
+| [0867-transpose-matrix](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0912-sort-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0412-fizz-buzz) |
+| [0867-transpose-matrix](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3894-traffic-signal-color](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/3894-traffic-signal-color) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0867-transpose-matrix](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1672-richest-customer-wealth) |
 ## Prefix Sum
 |  |
