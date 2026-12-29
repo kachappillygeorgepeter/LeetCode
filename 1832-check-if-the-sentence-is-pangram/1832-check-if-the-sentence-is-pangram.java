@@ -1,4 +1,4 @@
-class Solution {
+/*class Solution {
     public boolean checkIfPangram(String sentence) {
         boolean seen[]=new boolean[26];
         int count=0;
@@ -11,5 +11,16 @@ class Solution {
             }
         }
         return false;
+    }
+}*/
+
+class Solution {
+    public boolean checkIfPangram(String sentence) {
+
+        for(char ch='a'; ch<='z'; ch++)
+            if(sentence.indexOf(ch)==-1)
+                return false;
+
+        return true;
     }
 }
