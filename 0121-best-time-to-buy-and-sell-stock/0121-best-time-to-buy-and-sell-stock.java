@@ -22,13 +22,10 @@ class Solution
 1.Track the minimum stock price seen so far.
 2.Calculate the profit if you sell at the current price.
 3.Update the maximum profit.*/
-class Solution
-{
-    public int maxProfit(int[] prices)
-    {
+class Solution {
+    public int maxProfit(int[] prices) {
         int min_price=Integer.MAX_VALUE, max_profit=0;
-        for (int i=0; i<prices.length; i++)
-        {
+        for(int i=0; i<prices.length; i++) {
             if (prices[i]<min_price)
                 min_price=prices[i];
             else
