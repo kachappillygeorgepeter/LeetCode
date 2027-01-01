@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0706-design-hashmap) |
 | [0867-transpose-matrix](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0912-sort-an-array) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1672-richest-customer-wealth](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1672-richest-customer-wealth) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/0704-binary-search) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/kachappillygeorgepeter/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Bit Manipulation
 |  |
 | ------- |
